@@ -10,10 +10,10 @@
 //!
 //! ```toml
 //! [dependencies]
-//! idalib = "0.8"
+//! idalib = "0.7"
 //!
 //! [build-dependencies]
-//! idalib-build = "0.8"
+//! idalib-build = "0.7"
 //! ```
 //!
 //! Here is a basic example of a `build.rs` file:
@@ -79,6 +79,7 @@ use std::sync::{Mutex, MutexGuard, OnceLock};
 
 pub mod bookmarks;
 pub mod decompiler;
+pub mod frame;
 pub mod func;
 pub mod idb;
 pub mod insn;
@@ -87,8 +88,11 @@ pub mod meta;
 pub mod name;
 pub mod plugin;
 pub mod processor;
+pub mod script;
 pub mod segment;
 pub mod strings;
+pub mod types;
+pub mod udt;
 pub mod xref;
 
 pub use idalib_sys as ffi;
